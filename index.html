@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبدالرحمن | مواقع وتطبيقات عربية</title>
+<meta name="description" content="بعمل مواقع وتطبيقات عربية سريعة بتشتغل على الموبايل، وتسليم في أيام مش شهور. موقع ٣ صفحات بـ 4,000 ج.م، مع صفحة تجريبية مجانية قبل ما تدفع.">
+<meta name="theme-color" content="#0A0A0D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="عبدالرحمن | مواقع وتطبيقات عربية">
+<meta property="og:image" content="https://abdelrhmankarm92-cloud.github.io/portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="مواقع وتطبيقات عربية سريعة، بتشتغل على الموبايل، وتسليم في أيام. افتح شغلي وجرّبه بنفسك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0A0D; --card:#13131A; --card2:#171720;
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --ink:#F6F4EF; --muted:#A6A29B;
+  --gold:#E7B44C; --gold2:#F8DE9F; --gold3:#B37F2A;
+  --wa:#25D366;
+  --r:22px; --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Tajawal","Segoe UI",Tahoma,system-ui,sans-serif;
+  font-size:17px;line-height:1.75;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(70% 45% at 85% -5%,rgba(231,180,76,.17),transparent 65%),
+    radial-gradient(55% 40% at 5% 8%,rgba(231,180,76,.07),transparent 70%);
+}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{position:relative;z-index:1;width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{margin:0;line-height:1.28;letter-spacing:-.2px;font-weight:800}
+p{margin:0}
+
+/* ---------- nav ---------- */
+.nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;max-width:var(--max);margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px}
+.mark{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  font-weight:800;font-size:20px;color:#1a1204;
+  background:linear-gradient(150deg,var(--gold2),var(--gold) 45%,var(--gold3));
+  box-shadow:0 8px 22px -8px rgba(231,180,76,.8);
+}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15;font-weight:700;font-size:17px}
+.brand-txt small{font-size:11.5px;color:var(--muted);font-weight:500;letter-spacing:.2px}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:14px 22px;border-radius:14px;font-weight:700;font-size:16px;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  cursor:pointer;white-space:nowrap;
+}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:linear-gradient(150deg,var(--gold2),var(--gold) 55%,#cf9a3a);color:#171104;box-shadow:0 14px 30px -14px rgba(231,180,76,.9)}
+.btn-gold:hover{box-shadow:0 18px 36px -14px rgba(231,180,76,1);transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line2);color:var(--ink)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-wa{background:var(--wa);color:#04220f;box-shadow:0 14px 30px -16px rgba(37,211,102,.9)}
+.nav-cta{padding:10px 16px;font-size:14.5px;border-radius:11px}
+
+/* ---------- hero ---------- */
+.hero{padding-top:26px;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;
+  font-size:13px;font-weight:700;color:var(--gold2);
+  background:rgba(231,180,76,.1);border:1px solid rgba(231,180,76,.28);
+  padding:6px 13px;border-radius:999px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.16);font-style:normal}
+.hero h1{font-size:clamp(27px,6.4vw,46px);max-width:17ch}
+.hl{
+  background:linear-gradient(160deg,var(--gold2),var(--gold) 60%,#d8a23f);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{margin-top:18px;font-size:clamp(16px,4.3vw,19px);color:#CFCAC2;max-width:46ch;line-height:1.85}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.facts{
+  list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+  margin:34px 0 0;padding:16px 0 0;border-top:1px solid var(--line);
+}
+.facts li{display:flex;flex-direction:column;gap:2px;text-align:center}
+.facts b{font-size:clamp(20px,5.4vw,26px);font-weight:800;color:var(--gold2);letter-spacing:-.5px}
+.facts span{font-size:12.5px;color:var(--muted);line-height:1.5}
+
+/* ---------- section head ---------- */
+section{padding-top:64px}
+.sec-head{margin-bottom:26px}
+.kicker{
+  display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:1.6px;
+  color:var(--gold);margin-bottom:10px;
+}
+.kicker::after{content:"";display:block;width:34px;height:2px;margin-top:7px;background:linear-gradient(90deg,var(--gold),transparent)}
+.sec-head h2{font-size:clamp(24px,5.8vw,36px);max-width:22ch}
+.sec-head .sub{margin-top:10px;color:var(--muted);font-size:15.5px}
+
+/* ---------- work cards ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:22px}
+.card{
+  background:linear-gradient(180deg,var(--card2),var(--card));
+  border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 22px;
+  box-shadow:0 30px 60px -40px rgba(0,0,0,.9);
+  display:flex;flex-direction:column;gap:18px;
+}
+.device{
+  display:block;position:relative;width:250px;margin:2px auto 0;padding:8px;
+  border-radius:40px;background:linear-gradient(165deg,#33333d,#0d0d12 55%);
+  box-shadow:0 26px 50px -22px rgba(0,0,0,.95),inset 0 0 0 1px rgba(255,255,255,.1);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.device:hover{transform:translateY(-4px);box-shadow:0 34px 60px -22px rgba(0,0,0,1),inset 0 0 0 1px rgba(231,180,76,.35)}
+.device .screen{
+  display:block;position:relative;width:234px;height:506px;overflow:hidden;
+  border-radius:32px;background:#0b0b0f;
+}
+.device iframe{
+  position:absolute;top:0;left:0;width:390px;height:844px;border:0;
+  transform-origin:top left;transform:scale(.6);background:#0b0b0f;
+}
+.device .notch{
+  position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:3;
+  width:66px;height:7px;border-radius:99px;background:rgba(0,0,0,.55);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);pointer-events:none;
+}
+.card-body{display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:20px}
+.card p{color:#C6C2BA;font-size:15px;line-height:1.8}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.tags span{font-size:12px;font-weight:600;color:#D9D4CB;background:rgba(255,255,255,.055);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.link{
+  display:inline-flex;align-items:center;gap:7px;margin-top:4px;
+  font-weight:800;font-size:15px;color:var(--gold2);
+  border-bottom:1px solid rgba(231,180,76,.35);padding-bottom:2px;align-self:flex-start;
+}
+.link:hover{color:#fff;border-color:#fff}
+.link svg{width:15px;height:15px;transform:scaleX(-1)}
+
+/* ---------- offer ---------- */
+.price-card{
+  position:relative;border-radius:26px;padding:2px;
+  background:linear-gradient(150deg,rgba(231,180,76,.85),rgba(231,180,76,.12) 45%,rgba(255,255,255,.08));
+  box-shadow:0 40px 80px -50px rgba(231,180,76,.7);
+}
+.price-inner{background:linear-gradient(180deg,#15151d,#0f0f15);border-radius:24px;padding:26px 22px 24px}
+.price-top{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.amount{font-size:clamp(38px,10vw,54px);font-weight:800;letter-spacing:-2px;line-height:1;
+  background:linear-gradient(160deg,#fff,var(--gold2) 60%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.amount small{font-size:16px;font-weight:700;letter-spacing:0;margin-inline-start:8px;color:var(--muted);-webkit-text-fill-color:var(--muted)}
+.badge{font-size:13px;font-weight:800;color:#1a1204;background:linear-gradient(150deg,var(--gold2),var(--gold));padding:6px 14px;border-radius:999px}
+.checks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:13px}
+.checks li{display:flex;gap:11px;align-items:flex-start;font-size:15.5px;color:#DAD5CC;line-height:1.7}
+.checks .tick{
+  flex:0 0 22px;width:22px;height:22px;margin-top:3px;border-radius:50%;
+  display:grid;place-items:center;background:rgba(37,211,102,.14);border:1px solid rgba(37,211,102,.4);
+  color:var(--wa);font-size:12px;font-weight:900;
+}
+.wide{width:100%;margin-top:24px;padding:16px 20px;font-size:16.5px}
+.note{margin-top:12px;text-align:center;font-size:13px;color:var(--muted)}
+
+/* ---------- steps ---------- */
+.step-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.step-list li{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.step-list .num{
+  flex:0 0 42px;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  font-weight:800;font-size:18px;color:var(--gold2);background:rgba(231,180,76,.1);border:1px solid rgba(231,180,76,.28);
+}
+.step-list h3{font-size:17px;margin-bottom:4px}
+.step-list p{color:var(--muted);font-size:14.5px;line-height:1.75}
+
+/* ---------- final cta ---------- */
+.final{
+  margin-top:64px;border-radius:26px;padding:34px 22px;text-align:center;
+  background:radial-gradient(120% 120% at 50% 0%,rgba(231,180,76,.16),transparent 60%),linear-gradient(180deg,#15151d,#0d0d12);
+  border:1px solid rgba(231,180,76,.24);
+}
+.final h2{font-size:clamp(23px,6vw,32px);max-width:20ch;margin:0 auto}
+.final p{margin:14px auto 0;color:#C9C4BB;max-width:38ch;font-size:15.5px}
+.final .btn{margin-top:24px;padding:16px 26px;font-size:16.5px}
+
+/* ---------- footer ---------- */
+footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+.foot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.foot a{color:#D7D2C9;border-bottom:1px dotted rgba(255,255,255,.25)}
+.foot .gh{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;direction:ltr;unicode-bidi:isolate;white-space:nowrap;border-bottom:none;letter-spacing:-.2px}
+
+/* ---------- sticky mobile wa ---------- */
+.sticky-wa{
+  position:fixed;z-index:20;inset-inline:12px;bottom:12px;
+  display:none;align-items:center;justify-content:center;gap:10px;
+  padding:15px 18px;border-radius:16px;background:var(--wa);color:#04220f;
+  font-weight:800;font-size:16px;
+  box-shadow:0 18px 40px -12px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.18) inset;
+}
+@media(max-width:720px){
+  .sticky-wa{display:flex}
+  body{padding-bottom:78px}
+  section{padding-top:52px}
+}
+@media(min-width:760px){
+  .grid{grid-template-columns:repeat(3,1fr);gap:20px}
+  .device{width:100%;max-width:250px}
+  .card{padding:18px 18px 20px}
+  .price-inner{padding:32px 30px 28px}
+  .step-list{grid-template-columns:repeat(3,1fr)}
+  .step-list li{flex-direction:column;gap:12px}
+  .hero{padding-top:44px}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="mark">ع</span>
+    <span class="brand-txt">عبدالرحمن<small>مواقع وتطبيقات عربية</small></span>
+  </a>
+  <a class="btn btn-wa nav-cta" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">واتساب</a>
+</header>
+
+<main id="top">
+
+  <section class="hero wrap">
+    <span class="eyebrow"><i></i>متاح لشغل جديد</span>
+    <h1>بعمل <span class="hl">مواقع وتطبيقات عربية</span> سريعة، بتشتغل على الموبايل.</h1>
+    <p class="lead">تسليم في أيام مش شهور. تحت تقدر تفتح شغلي بنفسك وتجرّبه من موبايلك قبل ما تكلمني.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">كلمني على واتساب</a>
+      <a class="btn btn-ghost" href="#work">شوف الشغل</a>
+    </div>
+    <ul class="facts">
+      <li><b>٣</b><span>مشاريع شغالة تفتحها دلوقتي</span></li>
+      <li><b>4,000</b><span>ج.م لموقع ٣ صفحات</span></li>
+      <li><b>0</b><span>ج.م للصفحة التجريبية</span></li>
+    </ul>
+  </section>
+
+  <section id="work" class="wrap">
+    <div class="sec-head">
+      <span class="kicker">الشغل</span>
+      <h2>تلات حاجات شغالة دلوقتي، افتحها من موبايلك</h2>
+      <p class="sub">دي روابط لايف مش صور. تقدر تجرّبها جوه الموبايل اللي تحت أو تفتحها بالحجم الكامل.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <a class="device" href="https://abdelrhmankarm92-cloud.github.io/mahal-boss/" target="_blank" rel="noopener" aria-label="افتح ديمو برنامج حسابات المحلات">
+          <span class="notch"></span>
+          <span class="screen"><iframe src="https://abdelrhmankarm92-cloud.github.io/mahal-boss/" loading="lazy" title="ديمو: برنامج حسابات للمحلات"></iframe></span>
+        </a>
+        <div class="card-body">
+          <h3>برنامج حسابات للمحلات</h3>
+          <p>حسابات المحل في مكان واحد: مبيعات ومخزون وتقارير وحساب الزكاة، صاحب المحل يستخدمه من موبايله.</p>
+          <div class="tags"><span>تطبيق ويب</span><span>حسابات</span><span>موبايل</span></div>
+          <a class="link" href="https://abdelrhmankarm92-cloud.github.io/mahal-boss/" target="_blank" rel="noopener">افتح الديمو
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="device" href="https://abdelrhmankarm92-cloud.github.io/english-study-site/" target="_blank" rel="noopener" aria-label="افتح ديمو موقع منصة الإنجليزي">
+          <span class="notch"></span>
+          <span class="screen"><iframe src="https://abdelrhmankarm92-cloud.github.io/english-study-site/" loading="lazy" title="ديمو: موقع منصة إنجليزي"></iframe></span>
+        </a>
+        <div class="card-body">
+          <h3>موقع لمنصة إنجليزي</h3>
+          <p>موقع لمستر إنجليزي: اختيار الصف الدراسي، شرح الحصص، تدريبات وامتحانات، وصفحة كاملة لكل مرحلة.</p>
+          <div class="tags"><span>موقع تعليمي</span><span>عربي RTL</span><span>موبايل</span></div>
+          <a class="link" href="https://abdelrhmankarm92-cloud.github.io/english-study-site/" target="_blank" rel="noopener">افتح الديمو
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <a class="device" href="https://abdelrhmankarm92-cloud.github.io/Rafeeq/" target="_blank" rel="noopener" aria-label="افتح ديمو تطبيق رفيق">
+          <span class="notch"></span>
+          <span class="screen"><iframe src="https://abdelrhmankarm92-cloud.github.io/Rafeeq/" loading="lazy" title="ديمو: تطبيق رفيق"></iframe></span>
+        </a>
+        <div class="card-body">
+          <h3>تطبيق رفيق</h3>
+          <p>تطبيق إسلامي: مواقيت الصلاة واتجاه القبلة، والقرآن والأذكار والمسبحة، كله في تطبيق واحد على الموبايل.</p>
+          <div class="tags"><span>تطبيق ويب</span><span>أدوات إسلامية</span><span>موبايل</span></div>
+          <a class="link" href="https://abdelrhmankarm92-cloud.github.io/Rafeeq/" target="_blank" rel="noopener">افتح الديمو
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="offer" class="wrap">
+    <div class="sec-head">
+      <span class="kicker">العرض</span>
+      <h2>موقع ٣ صفحات بـ 4,000&nbsp;ج.م</h2>
+      <p class="sub">سعر واضح من الأول، ومفيش أي دفع قبل ما تشوف شغلك بعينك.</p>
+    </div>
+
+    <div class="price-card">
+      <div class="price-inner">
+        <div class="price-top">
+          <span class="amount">4,000<small>ج.م</small></span>
+          <span class="badge">موقع ٣ صفحات</span>
+        </div>
+        <ul class="checks">
+          <li><span class="tick">✓</span><span>تصميم عربي كامل من اليمين للشمال، ومظبوط على الموبايل قبل الكمبيوتر.</span></li>
+          <li><span class="tick">✓</span><span>50% مقدمًا، و50% باقي.</span></li>
+          <li><span class="tick">✓</span><span>صفحة تجريبية مجانية تشوفها قبل ما تدفع أي مليم.</span></li>
+          <li><span class="tick">✓</span><span>تسليم في أيام مش شهور.</span></li>
+        </ul>
+        <a class="btn btn-gold wide" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">ابدأ بصفحة تجريبية مجانية</a>
+        <p class="note">الدفع مش على الصفحة دي. أول خطوة رسالة واتساب.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head">
+      <span class="kicker">إزاي بنبدأ</span>
+      <h2>تلات خطوات وبس</h2>
+    </div>
+    <ol class="step-list">
+      <li>
+        <span class="num">١</span>
+        <div><h3>كلمني على واتساب</h3><p>قولي نشاطك وإيه اللي محتاجه، وابعتلي أي حاجة عندك من شغل أو صور.</p></div>
+      </li>
+      <li>
+        <span class="num">٢</span>
+        <div><h3>أعملك صفحة تجريبية</h3><p>ببلاش. تشوف شكل شغلك على الحقيقي قبل أي دفع، وتقولي رأيك.</p></div>
+      </li>
+      <li>
+        <span class="num">٣</span>
+        <div><h3>نكمّل على الحقيقي</h3><p>لو عجبك، تدفع 50% وأكمّل الموقع كامل وأسلّمهولك في أيام.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <div class="final">
+      <h2>عايز موقع بيشتغل من الموبايل صح؟</h2>
+      <p>ابعتلي رسالة واحدة على واتساب وقولي نشاطك. الرد مني أنا، مش بوت.</p>
+      <a class="btn btn-gold" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">كلمني على واتساب</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <div class="foot">
+    <span>عبدالرحمن · مواقع وتطبيقات عربية · 2026</span>
+    <a class="gh" href="https://github.com/abdelrhmankarm92-cloud" target="_blank" rel="noopener">github.com/abdelrhmankarm92-cloud</a>
+  </div>
+</footer>
+
+<a class="sticky-wa" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">واتساب · اسأل عن موقعك</a>
+
+</body>
+</html>
