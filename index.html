@@ -209,6 +209,15 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
   body{padding-bottom:78px}
   section{padding-top:52px}
 }
+.hero-visual{display:none}
+@media(min-width:900px){
+  .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:10px}
+  .hero-copy{min-width:0}
+  .hero-visual{display:flex;justify-content:center}
+  .hero-visual .device{transform:rotate(-3deg)}
+  .hero-visual .device:hover{transform:rotate(-3deg) translateY(-4px)}
+  .facts{margin-top:40px}
+}
 @media(min-width:760px){
   .grid{grid-template-columns:repeat(3,1fr);gap:20px}
   .device{width:100%;max-width:250px}
@@ -232,6 +241,7 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
 <main id="top">
 
   <section class="hero wrap">
+   <div class="hero-copy">
     <span class="eyebrow"><i></i>متاح لشغل جديد</span>
     <h1>بعمل <span class="hl">مواقع وتطبيقات عربية</span> سريعة، بتشتغل على الموبايل.</h1>
     <p class="lead">تسليم في أيام مش شهور. تحت تقدر تفتح شغلي بنفسك وتجرّبه من موبايلك قبل ما تكلمني.</p>
@@ -244,6 +254,13 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
       <li><b>4,000</b><span>ج.م لموقع ٣ صفحات</span></li>
       <li><b>0</b><span>ج.م للصفحة التجريبية</span></li>
     </ul>
+   </div>
+   <div class="hero-visual" aria-hidden="true">
+     <a class="device" href="https://abdelrhmankarm92-cloud.github.io/mahal-boss/" target="_blank" rel="noopener" tabindex="-1" aria-label="ديمو برنامج حسابات المحلات">
+       <span class="notch"></span>
+       <span class="screen"><iframe src="https://abdelrhmankarm92-cloud.github.io/mahal-boss/" loading="lazy" title="ديمو: برنامج حسابات للمحلات"></iframe></span>
+     </a>
+   </div>
   </section>
 
   <section id="work" class="wrap">
