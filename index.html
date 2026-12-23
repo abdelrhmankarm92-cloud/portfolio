@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>عبدالرحمن | مواقع وتطبيقات عربية</title>
 <meta name="description" content="بعمل مواقع وتطبيقات عربية سريعة بتشتغل على الموبايل، وتسليم في أيام مش شهور. موقع ٣ صفحات بـ 4,000 ج.م، مع صفحة تجريبية مجانية قبل ما تدفع.">
-<meta name="theme-color" content="#0A0A0D">
+<meta name="theme-color" content="#EAF2FF">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="عبدالرحمن | مواقع وتطبيقات عربية">
@@ -19,40 +19,55 @@
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0A0A0D; --card:#13131A; --card2:#171720;
-  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
-  --ink:#F6F4EF; --muted:#A6A29B;
-  --gold:#E7B44C; --gold2:#F8DE9F; --gold3:#B37F2A;
+  --bg:#EEF4FF; --bg2:#FFFFFF;
+  --glass:rgba(255,255,255,.62); --glass2:rgba(255,255,255,.72); --glass3:rgba(255,255,255,.80);
+  --line:rgba(255,255,255,.78); --line2:rgba(37,99,235,.16);
+  --ink:#0B1B33; --muted:#5B6B85;
+  --blue:#2563EB; --blue2:#3B82F6; --blue3:#1D4ED8; --blue-soft:rgba(37,99,235,.10);
   --wa:#25D366;
   --r:22px; --max:1080px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{
-  margin:0;background:var(--bg);color:var(--ink);
+  margin:0;color:var(--ink);
   font-family:"Tajawal","Segoe UI",Tahoma,system-ui,sans-serif;
   font-size:17px;line-height:1.75;overflow-x:hidden;
+  background:linear-gradient(180deg,#D9E8FF 0%,#EDF4FF 34%,#F8FBFF 68%,#FFFFFF 100%);
+  background-attachment:fixed;
 }
 body::before{
   content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
   background:
-    radial-gradient(70% 45% at 85% -5%,rgba(231,180,76,.17),transparent 65%),
-    radial-gradient(55% 40% at 5% 8%,rgba(231,180,76,.07),transparent 70%);
+    radial-gradient(46% 34% at 88% 2%,rgba(37,99,235,.30),transparent 70%),
+    radial-gradient(44% 32% at 4% 10%,rgba(96,165,250,.30),transparent 72%),
+    radial-gradient(52% 34% at 55% 98%,rgba(147,197,253,.28),transparent 75%);
+  filter:blur(10px);
 }
 a{color:inherit;text-decoration:none}
 img,svg{display:block;max-width:100%}
 .wrap{position:relative;z-index:1;width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
 h1,h2,h3{margin:0;line-height:1.28;letter-spacing:-.2px;font-weight:800}
 p{margin:0}
+section{scroll-margin-top:88px}
 
 /* ---------- nav ---------- */
-.nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;max-width:var(--max);margin:0 auto}
+.nav{
+  position:sticky;top:0;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px max(18px,calc((100% - var(--max))/2 + 20px));
+  background:rgba(255,255,255,.58);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);
+  backdrop-filter:blur(22px) saturate(180%);
+  border-bottom:1px solid rgba(255,255,255,.7);
+  box-shadow:0 14px 34px -28px rgba(23,54,110,.55),inset 0 1px 0 rgba(255,255,255,.9);
+}
 .brand{display:flex;align-items:center;gap:10px}
 .mark{
   width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
-  font-weight:800;font-size:20px;color:#1a1204;
-  background:linear-gradient(150deg,var(--gold2),var(--gold) 45%,var(--gold3));
-  box-shadow:0 8px 22px -8px rgba(231,180,76,.8);
+  font-weight:800;font-size:20px;color:#fff;
+  background:linear-gradient(150deg,#7EB3FF,var(--blue) 55%,#1E40AF);
+  box-shadow:0 12px 26px -12px rgba(37,99,235,.85),inset 0 1px 0 rgba(255,255,255,.6);
 }
 .brand-txt{display:flex;flex-direction:column;line-height:1.15;font-weight:700;font-size:17px}
 .brand-txt small{font-size:11.5px;color:var(--muted);font-weight:500;letter-spacing:.2px}
@@ -65,35 +80,50 @@ p{margin:0}
   cursor:pointer;white-space:nowrap;
 }
 .btn:active{transform:translateY(1px)}
-.btn-gold{background:linear-gradient(150deg,var(--gold2),var(--gold) 55%,#cf9a3a);color:#171104;box-shadow:0 14px 30px -14px rgba(231,180,76,.9)}
-.btn-gold:hover{box-shadow:0 18px 36px -14px rgba(231,180,76,1);transform:translateY(-1px)}
-.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line2);color:var(--ink)}
-.btn-ghost:hover{background:rgba(255,255,255,.08)}
-.btn-wa{background:var(--wa);color:#04220f;box-shadow:0 14px 30px -16px rgba(37,211,102,.9)}
+.btn-primary{
+  background:linear-gradient(150deg,#3B82F6,var(--blue) 55%,var(--blue3));color:#fff;
+  box-shadow:0 18px 36px -18px rgba(37,99,235,.9),inset 0 1px 0 rgba(255,255,255,.4);
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 24px 46px -18px rgba(37,99,235,.95),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-ghost{
+  background:rgba(255,255,255,.55);border-color:rgba(255,255,255,.9);color:var(--blue3);
+  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);
+  box-shadow:0 14px 30px -24px rgba(23,54,110,.7),inset 0 1px 0 rgba(255,255,255,.9);
+}
+.btn-ghost:hover{background:rgba(255,255,255,.82)}
+.btn-wa{
+  background:linear-gradient(160deg,#3DDC7A,var(--wa) 60%,#1EBE5B);color:#04220f;
+  box-shadow:0 16px 32px -18px rgba(37,211,102,.9),inset 0 1px 0 rgba(255,255,255,.35);
+}
 .nav-cta{padding:10px 16px;font-size:14.5px;border-radius:11px}
 
 /* ---------- hero ---------- */
-.hero{padding-top:26px;position:relative}
+.hero{padding-top:34px;position:relative}
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;
-  font-size:13px;font-weight:700;color:var(--gold2);
-  background:rgba(231,180,76,.1);border:1px solid rgba(231,180,76,.28);
+  font-size:13px;font-weight:700;color:var(--blue3);
+  background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%);
   padding:6px 13px;border-radius:999px;
+  box-shadow:0 10px 24px -20px rgba(23,54,110,.8),inset 0 1px 0 rgba(255,255,255,.95);
 }
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.16);font-style:normal}
-.hero h1{font-size:clamp(27px,6.4vw,46px);max-width:17ch}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.18);font-style:normal}
+.hero h1{font-size:clamp(27px,6.4vw,46px);max-width:17ch;letter-spacing:-.6px}
 .hl{
-  background:linear-gradient(160deg,var(--gold2),var(--gold) 60%,#d8a23f);
+  background:linear-gradient(160deg,#1E40AF,var(--blue) 60%,var(--blue3));
   -webkit-background-clip:text;background-clip:text;color:transparent;
 }
-.lead{margin-top:18px;font-size:clamp(16px,4.3vw,19px);color:#CFCAC2;max-width:46ch;line-height:1.85}
+.lead{margin-top:18px;font-size:clamp(16px,4.3vw,19px);color:#3E5070;max-width:46ch;line-height:1.85}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .facts{
   list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
-  margin:34px 0 0;padding:16px 0 0;border-top:1px solid var(--line);
+  margin:34px 0 0;padding:18px 16px 16px;border-radius:20px;
+  background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.85);
+  -webkit-backdrop-filter:blur(20px) saturate(175%);backdrop-filter:blur(20px) saturate(175%);
+  box-shadow:0 24px 50px -40px rgba(23,54,110,.8),inset 0 1px 0 rgba(255,255,255,.95);
 }
 .facts li{display:flex;flex-direction:column;gap:2px;text-align:center}
-.facts b{font-size:clamp(20px,5.4vw,26px);font-weight:800;color:var(--gold2);letter-spacing:-.5px}
+.facts b{font-size:clamp(20px,5.4vw,26px);font-weight:800;color:var(--blue3);letter-spacing:-.5px}
 .facts span{font-size:12.5px;color:var(--muted);line-height:1.5}
 
 /* ---------- section head ---------- */
@@ -101,81 +131,98 @@ section{padding-top:64px}
 .sec-head{margin-bottom:26px}
 .kicker{
   display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:1.6px;
-  color:var(--gold);margin-bottom:10px;
+  color:var(--blue);margin-bottom:10px;
 }
-.kicker::after{content:"";display:block;width:34px;height:2px;margin-top:7px;background:linear-gradient(90deg,var(--gold),transparent)}
+.kicker::after{content:"";display:block;width:34px;height:2px;margin-top:7px;background:linear-gradient(90deg,var(--blue),transparent)}
 .sec-head h2{font-size:clamp(24px,5.8vw,36px);max-width:22ch}
 .sec-head .sub{margin-top:10px;color:var(--muted);font-size:15.5px}
 
 /* ---------- work cards ---------- */
 .grid{display:grid;grid-template-columns:1fr;gap:22px}
 .card{
-  background:linear-gradient(180deg,var(--card2),var(--card));
+  background:var(--glass);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
   border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 22px;
-  box-shadow:0 30px 60px -40px rgba(0,0,0,.9);
+  box-shadow:0 34px 70px -46px rgba(23,54,110,.85),inset 0 1px 0 rgba(255,255,255,.95);
   display:flex;flex-direction:column;gap:18px;
 }
 .device{
   display:block;position:relative;width:250px;margin:2px auto 0;padding:8px;
-  border-radius:40px;background:linear-gradient(165deg,#33333d,#0d0d12 55%);
-  box-shadow:0 26px 50px -22px rgba(0,0,0,.95),inset 0 0 0 1px rgba(255,255,255,.1);
+  border-radius:40px;
+  background:linear-gradient(165deg,rgba(255,255,255,.9),rgba(255,255,255,.55) 55%,rgba(219,234,254,.7));
+  -webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);
+  border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 30px 60px -30px rgba(23,54,110,.75),inset 0 1px 0 rgba(255,255,255,1);
   transition:transform .25s ease,box-shadow .25s ease;
 }
-.device:hover{transform:translateY(-4px);box-shadow:0 34px 60px -22px rgba(0,0,0,1),inset 0 0 0 1px rgba(231,180,76,.35)}
+.device:hover{transform:translateY(-4px);box-shadow:0 38px 70px -30px rgba(37,99,235,.55),inset 0 1px 0 rgba(255,255,255,1)}
 .device .screen{
   display:block;position:relative;width:234px;height:506px;overflow:hidden;
-  border-radius:32px;background:#0b0b0f;
+  border-radius:32px;background:#F3F8FF;
+  box-shadow:inset 0 0 0 1px rgba(11,27,51,.08);
 }
 .device iframe{
   position:absolute;top:0;left:0;width:390px;height:844px;border:0;
-  transform-origin:top left;transform:scale(.6);background:#0b0b0f;
+  transform-origin:top left;transform:scale(.6);background:#fff;
 }
 .device .notch{
   position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:3;
-  width:66px;height:7px;border-radius:99px;background:rgba(0,0,0,.55);
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);pointer-events:none;
+  width:66px;height:7px;border-radius:99px;background:rgba(11,27,51,.35);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);pointer-events:none;
 }
 .card-body{display:flex;flex-direction:column;gap:10px}
 .card h3{font-size:20px}
-.card p{color:#C6C2BA;font-size:15px;line-height:1.8}
+.card p{color:#43566F;font-size:15px;line-height:1.8}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
-.tags span{font-size:12px;font-weight:600;color:#D9D4CB;background:rgba(255,255,255,.055);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.tags span{font-size:12px;font-weight:600;color:var(--blue3);background:rgba(255,255,255,.72);border:1px solid rgba(37,99,235,.16);padding:4px 10px;border-radius:999px}
 .link{
   display:inline-flex;align-items:center;gap:7px;margin-top:4px;
-  font-weight:800;font-size:15px;color:var(--gold2);
-  border-bottom:1px solid rgba(231,180,76,.35);padding-bottom:2px;align-self:flex-start;
+  font-weight:800;font-size:15px;color:var(--blue3);
+  border-bottom:1px solid rgba(37,99,235,.35);padding-bottom:2px;align-self:flex-start;
 }
-.link:hover{color:#fff;border-color:#fff}
+.link:hover{color:#0B1B33;border-color:rgba(11,27,51,.5)}
 .link svg{width:15px;height:15px;transform:scaleX(-1)}
 
 /* ---------- offer ---------- */
 .price-card{
-  position:relative;border-radius:26px;padding:2px;
-  background:linear-gradient(150deg,rgba(231,180,76,.85),rgba(231,180,76,.12) 45%,rgba(255,255,255,.08));
-  box-shadow:0 40px 80px -50px rgba(231,180,76,.7);
+  position:relative;border-radius:26px;padding:1.5px;
+  background:linear-gradient(150deg,rgba(255,255,255,.98),rgba(37,99,235,.30) 45%,rgba(255,255,255,.75));
+  box-shadow:0 46px 90px -60px rgba(37,99,235,.8);
 }
-.price-inner{background:linear-gradient(180deg,#15151d,#0f0f15);border-radius:24px;padding:26px 22px 24px}
-.price-top{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.price-inner{
+  background:var(--glass2);border-radius:24px;padding:26px 22px 24px;
+  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,1);
+}
+.price-top{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid rgba(37,99,235,.14)}
 .amount{font-size:clamp(38px,10vw,54px);font-weight:800;letter-spacing:-2px;line-height:1;
-  background:linear-gradient(160deg,#fff,var(--gold2) 60%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  background:linear-gradient(160deg,#0B1B33,var(--blue3) 55%,var(--blue2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .amount small{font-size:16px;font-weight:700;letter-spacing:0;margin-inline-start:8px;color:var(--muted);-webkit-text-fill-color:var(--muted)}
-.badge{font-size:13px;font-weight:800;color:#1a1204;background:linear-gradient(150deg,var(--gold2),var(--gold));padding:6px 14px;border-radius:999px}
+.badge{font-size:13px;font-weight:800;color:#fff;background:linear-gradient(150deg,var(--blue2),var(--blue));padding:6px 14px;border-radius:999px;box-shadow:0 10px 22px -14px rgba(37,99,235,.9)}
 .checks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:13px}
-.checks li{display:flex;gap:11px;align-items:flex-start;font-size:15.5px;color:#DAD5CC;line-height:1.7}
+.checks li{display:flex;gap:11px;align-items:flex-start;font-size:15.5px;color:#33465F;line-height:1.7}
 .checks .tick{
   flex:0 0 22px;width:22px;height:22px;margin-top:3px;border-radius:50%;
   display:grid;place-items:center;background:rgba(37,211,102,.14);border:1px solid rgba(37,211,102,.4);
-  color:var(--wa);font-size:12px;font-weight:900;
+  color:#128C4A;font-size:12px;font-weight:900;
 }
 .wide{width:100%;margin-top:24px;padding:16px 20px;font-size:16.5px}
 .note{margin-top:12px;text-align:center;font-size:13px;color:var(--muted)}
 
 /* ---------- steps ---------- */
 .step-list{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
-.step-list li{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.step-list li{
+  display:flex;gap:16px;align-items:flex-start;
+  background:var(--glass);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid var(--line);border-radius:18px;padding:18px;
+  box-shadow:0 26px 56px -44px rgba(23,54,110,.85),inset 0 1px 0 rgba(255,255,255,.95);
+}
 .step-list .num{
   flex:0 0 42px;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
-  font-weight:800;font-size:18px;color:var(--gold2);background:rgba(231,180,76,.1);border:1px solid rgba(231,180,76,.28);
+  font-weight:800;font-size:18px;color:var(--blue3);
+  background:rgba(255,255,255,.75);border:1px solid rgba(37,99,235,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,1);
 }
 .step-list h3{font-size:17px;margin-bottom:4px}
 .step-list p{color:var(--muted);font-size:14.5px;line-height:1.75}
@@ -183,26 +230,29 @@ section{padding-top:64px}
 /* ---------- final cta ---------- */
 .final{
   margin-top:64px;border-radius:26px;padding:34px 22px;text-align:center;
-  background:radial-gradient(120% 120% at 50% 0%,rgba(231,180,76,.16),transparent 60%),linear-gradient(180deg,#15151d,#0d0d12);
-  border:1px solid rgba(231,180,76,.24);
+  background:radial-gradient(120% 120% at 50% 0%,rgba(37,99,235,.16),transparent 62%),var(--glass2);
+  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 44px 90px -56px rgba(23,54,110,.8),inset 0 1px 0 rgba(255,255,255,1);
 }
 .final h2{font-size:clamp(23px,6vw,32px);max-width:20ch;margin:0 auto}
-.final p{margin:14px auto 0;color:#C9C4BB;max-width:38ch;font-size:15.5px}
+.final p{margin:14px auto 0;color:#40536C;max-width:38ch;font-size:15.5px}
 .final .btn{margin-top:24px;padding:16px 26px;font-size:16.5px}
 
 /* ---------- footer ---------- */
-footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid rgba(37,99,235,.14);color:var(--muted);font-size:13.5px}
 .foot{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
-.foot a{color:#D7D2C9;border-bottom:1px dotted rgba(255,255,255,.25)}
+.foot a{color:#1E3A6B;border-bottom:1px dotted rgba(37,99,235,.35)}
 .foot .gh{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;direction:ltr;unicode-bidi:isolate;white-space:nowrap;border-bottom:none;letter-spacing:-.2px}
 
 /* ---------- sticky mobile wa ---------- */
 .sticky-wa{
   position:fixed;z-index:20;inset-inline:12px;bottom:12px;
   display:none;align-items:center;justify-content:center;gap:10px;
-  padding:15px 18px;border-radius:16px;background:var(--wa);color:#04220f;
+  padding:15px 18px;border-radius:16px;
+  background:linear-gradient(160deg,#3DDC7A,var(--wa) 60%,#1EBE5B);color:#04220f;
   font-weight:800;font-size:16px;
-  box-shadow:0 18px 40px -12px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.18) inset;
+  box-shadow:0 22px 44px -16px rgba(23,54,110,.55),inset 0 1px 0 rgba(255,255,255,.35);
 }
 @media(max-width:720px){
   .sticky-wa{display:flex}
@@ -227,6 +277,16 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
   .step-list li{flex-direction:column;gap:12px}
   .hero{padding-top:44px}
 }
+
+/* ---------- no backdrop-filter fallback ---------- */
+@supports not ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){
+  body{background:linear-gradient(180deg,#DCE9FF 0%,#F2F7FF 40%,#FFFFFF 100%)}
+  body::before{display:none}
+  .nav{background:#FFFFFF;border-bottom:1px solid #E2EAF7}
+  .card,.step-list li,.price-inner,.final{background:#FFFFFF;border-color:#E2EAF7}
+  .device{background:linear-gradient(165deg,#FFFFFF,#EEF4FF);border-color:#E2EAF7}
+  .facts,.eyebrow,.btn-ghost,.tags span,.step-list .num{background:#FBFDFF}
+}
 </style>
 </head>
 <body>
@@ -246,7 +306,7 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
     <h1>بعمل <span class="hl">مواقع وتطبيقات عربية</span> سريعة، بتشتغل على الموبايل.</h1>
     <p class="lead">تسليم في أيام مش شهور. تحت تقدر تفتح شغلي بنفسك وتجرّبه من موبايلك قبل ما تكلمني.</p>
     <div class="cta-row">
-      <a class="btn btn-gold" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">كلمني على واتساب</a>
+      <a class="btn btn-primary" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">كلمني على واتساب</a>
       <a class="btn btn-ghost" href="#work">شوف الشغل</a>
     </div>
     <ul class="facts">
@@ -339,7 +399,7 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
           <li><span class="tick">✓</span><span>صفحة تجريبية مجانية تشوفها قبل ما تدفع أي مليم.</span></li>
           <li><span class="tick">✓</span><span>تسليم في أيام مش شهور.</span></li>
         </ul>
-        <a class="btn btn-gold wide" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">ابدأ بصفحة تجريبية مجانية</a>
+        <a class="btn btn-primary wide" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">ابدأ بصفحة تجريبية مجانية</a>
         <p class="note">الدفع مش على الصفحة دي. أول خطوة رسالة واتساب.</p>
       </div>
     </div>
@@ -370,7 +430,7 @@ footer{margin-top:56px;padding:26px 0 40px;border-top:1px solid var(--line);colo
     <div class="final">
       <h2>عايز موقع بيشتغل من الموبايل صح؟</h2>
       <p>ابعتلي رسالة واحدة على واتساب وقولي نشاطك. الرد مني أنا، مش بوت.</p>
-      <a class="btn btn-gold" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">كلمني على واتساب</a>
+      <a class="btn btn-primary" href="https://wa.me/201286656319?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85+%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%AA%D9%83+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D9%85%D9%88%D9%82%D8%B9+%D8%A7%D9%84%D9%80%D9%A3+%D8%B5%D9%81%D8%AD%D8%A7%D8%AA." target="_blank" rel="noopener">كلمني على واتساب</a>
     </div>
   </section>
 
